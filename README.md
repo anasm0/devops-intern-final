@@ -1,5 +1,7 @@
 # DevOps Intern Final Assessment
 
+[![DevOps CI](https://github.com/anasm0/devops-intern-final/actions/workflows/ci.yml/badge.svg)](https://github.com/anasm0/devops-intern-final/actions/workflows/ci.yml)
+
 **Name:** Muhammad Anas Farooq  
 **Date:** 05 August 2026
 
