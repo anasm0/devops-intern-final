@@ -32,8 +32,13 @@ devops-intern-final/
 ├── nomad/
 │   └── hello.nomad
 │
-└── monitoring/
-    └── loki_setup.txt
+├── monitoring/
+│   └── loki_setup.txt
+│
+└── screenshots/
+    ├── docker-build.png
+    ├── docker-run.png
+    └── github-actions.png
 ```
 
 ---
@@ -172,6 +177,22 @@ docker logs loki
 GitHub Repository:
 
 https://github.com/anasm0/devops-intern-final
+
+---
+
+# Screenshots
+
+## Docker Build
+
+![Docker Build](screenshots/docker-build.png)
+
+## Docker Run
+
+![Docker Run](screenshots/docker-run.png)
+
+## GitHub Actions
+
+![GitHub Actions](screenshots/github-actions.png)
 
 ---
 
